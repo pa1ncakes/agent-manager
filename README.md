@@ -91,6 +91,22 @@ Agent Manager will:
 - Checks against latest Anthropic documentation
 - Maintains backward compatibility on refactors
 
+### Agent Validator
+The **agent-validator** is a specialized linter agent that validates agent files against Anthropic 2025 standards:
+- Comprehensive frontmatter validation (fields, syntax, values)
+- Required sections checking (7 mandatory sections)
+- Best practices auditing (tool count, workflow structure, output format)
+- Detailed JSON validation reports with actionable fixes
+- Critical/Error/Warning/Suggestion severity levels
+
+**Usage:**
+```bash
+# In Claude Code
+"Use the agent-validator to validate .claude/agents/my-agent.md"
+```
+
+See [agent-validator.md](agent-validator.md) for full documentation.
+
 ## Requirements
 
 - Claude Code CLI installed
@@ -184,7 +200,7 @@ Contributions welcome! Please:
 
 ## Roadmap
 
-- [ ] Add agent validation linter
+- [x] Add agent validation linter (see [agent-validator.md](agent-validator.md))
 - [ ] Create agent template library
 - [ ] Build agent dependency analyzer
 - [ ] Add CI/CD for agent testing
